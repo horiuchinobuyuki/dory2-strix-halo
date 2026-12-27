@@ -1,0 +1,34 @@
+{
+  "name": "lookup-4-json",
+  "concurrency": 1,
+  "prompt_tokens": 396,
+  "generated": 128,
+  "wall_s": 1.2967605518642813,
+  "throughput": 98.70750603569907,
+  "ttft_ms": [
+    291.1160399671644,
+    291.1160399671644
+  ],
+  "tpot_ms": [
+    7.913903969406026,
+    7.913903969406026
+  ],
+  "cached": 0,
+  "accepted": 105,
+  "drafted": 146,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "json",
+      "k": 4,
+      "prefix": 4,
+      "output": 128,
+      "sha256": "3c3f94f76177709b566312b8cb10cccf5be7886622b80b845a910644a3c8bbeb",
+      "ttft_ms": 291.1160399671644,
+      "tpot_ms": 7.913903969406026,
+      "seconds": 1.296248801983893,
+      "match": true
+    }
+  ]
+}

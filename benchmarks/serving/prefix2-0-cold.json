@@ -1,0 +1,34 @@
+{
+  "name": "prefix2-0-cold",
+  "concurrency": 1,
+  "prompt_tokens": 16384,
+  "generated": 128,
+  "wall_s": 9.72845130902715,
+  "throughput": 13.157284333758984,
+  "ttft_ms": [
+    6079.274554969743,
+    6079.274554969743
+  ],
+  "tpot_ms": [
+    28.721504030734536,
+    28.721504030734536
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "prefix2-0",
+      "k": 4,
+      "prefix": 2,
+      "output": 128,
+      "sha256": "e0646bd0b3022d85544f4e10db37378bc21b4a8fe66e3115368e4d833eec6306",
+      "ttft_ms": 6079.274554969743,
+      "tpot_ms": 28.721504030734536,
+      "seconds": 9.727017692988738,
+      "match": true
+    }
+  ]
+}

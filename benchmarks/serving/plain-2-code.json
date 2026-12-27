@@ -1,0 +1,34 @@
+{
+  "name": "plain-2-code",
+  "concurrency": 1,
+  "prompt_tokens": 14,
+  "generated": 128,
+  "wall_s": 2.052070493111387,
+  "throughput": 62.37602481478307,
+  "ttft_ms": [
+    30.258855083957314,
+    30.258855083957314
+  ],
+  "tpot_ms": [
+    15.901195472033004,
+    15.901195472033004
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "code",
+      "k": 2,
+      "prefix": 2,
+      "output": 128,
+      "sha256": "97635c4cbd369c621a32dc8ccf6a86912058afa79469f18be0cfef42e062191c",
+      "ttft_ms": 30.258855083957314,
+      "tpot_ms": 15.901195472033004,
+      "seconds": 2.0497850570827723,
+      "match": true
+    }
+  ]
+}

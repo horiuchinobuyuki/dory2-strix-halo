@@ -1,0 +1,27 @@
+build/
+build-cpu/
+build-hip/
+models/
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+.env
+tmp/
+runs/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.npz
+__pycache__/
+.pytest_cache/
+# Keep prompts, answers and generated comparison data private.
+benchmarks/data/
+benchmarks/answers/
+benchmarks/gold.json
+.ruff_cache/
+benchmarks/logs/
+benchmarks/night/
+benchmarks/report/

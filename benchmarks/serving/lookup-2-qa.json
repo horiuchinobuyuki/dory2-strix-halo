@@ -1,0 +1,34 @@
+{
+  "name": "lookup-2-qa",
+  "concurrency": 1,
+  "prompt_tokens": 20,
+  "generated": 128,
+  "wall_s": 2.120820699026808,
+  "throughput": 60.35399412064208,
+  "ttft_ms": [
+    41.9867429882288,
+    41.9867429882288
+  ],
+  "tpot_ms": [
+    16.36312348863447,
+    16.36312348863447
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "qa",
+      "k": 2,
+      "prefix": 2,
+      "output": 128,
+      "sha256": "bb579fa27f0615dc26eb63da0b429b2edfe9b392240dde2a62b76ccb516fd952",
+      "ttft_ms": 41.9867429882288,
+      "tpot_ms": 16.36312348863447,
+      "seconds": 2.1202229510527104,
+      "match": true
+    }
+  ]
+}

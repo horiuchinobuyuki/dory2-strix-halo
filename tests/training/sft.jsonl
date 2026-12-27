@@ -1,0 +1,2 @@
+{"messages":[{"role":"user","content":"What is 2 + 2?"},{"role":"assistant","content":"4"}]}
+{"prompt":"What is 3 + 4?","completion":"7"}

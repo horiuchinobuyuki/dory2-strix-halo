@@ -1,0 +1,34 @@
+{
+  "name": "draft-4-math",
+  "concurrency": 1,
+  "prompt_tokens": 23,
+  "generated": 128,
+  "wall_s": 2.1121730781160295,
+  "throughput": 60.60109435452642,
+  "ttft_ms": [
+    70.38816600106657,
+    70.38816600106657
+  ],
+  "tpot_ms": [
+    16.069517456229747,
+    16.069517456229747
+  ],
+  "cached": 0,
+  "accepted": 101,
+  "drafted": 101,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "math",
+      "k": 4,
+      "prefix": 4,
+      "output": 128,
+      "sha256": "5d497d180184ded5314f49630cf7d8d06b6472737bf2a1d37e20fabecceebc2a",
+      "ttft_ms": 70.38816600106657,
+      "tpot_ms": 16.069517456229747,
+      "seconds": 2.111286039929837,
+      "match": true
+    }
+  ]
+}

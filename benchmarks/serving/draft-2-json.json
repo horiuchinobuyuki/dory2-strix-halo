@@ -1,0 +1,34 @@
+{
+  "name": "draft-2-json",
+  "concurrency": 1,
+  "prompt_tokens": 396,
+  "generated": 128,
+  "wall_s": 1.84672305197455,
+  "throughput": 69.31196308138357,
+  "ttft_ms": [
+    179.04131091199815,
+    179.04131091199815
+  ],
+  "tpot_ms": [
+    13.125811945500336,
+    13.125811945500336
+  ],
+  "cached": 0,
+  "accepted": 101,
+  "drafted": 101,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "json",
+      "k": 2,
+      "prefix": 2,
+      "output": 128,
+      "sha256": "3c3f94f76177709b566312b8cb10cccf5be7886622b80b845a910644a3c8bbeb",
+      "ttft_ms": 179.04131091199815,
+      "tpot_ms": 13.125811945500336,
+      "seconds": 1.8461129050701857,
+      "match": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "mixed-reference",
+  "concurrency": 1,
+  "prompt_tokens": 16384,
+  "generated": 1024,
+  "wall_s": 26.020571062108502,
+  "throughput": 39.35347912064706,
+  "ttft_ms": [
+    1616.038147942163,
+    2285.0534541066736
+  ],
+  "tpot_ms": [
+    19.169138952651444,
+    26.761541737462668
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 4,
+  "rows": [
+    {
+      "id": "colors-0",
+      "k": 1,
+      "prefix": 1,
+      "output": 256,
+      "sha256": "143ef76a8672cb022dbc11fbabfec07bec306d551a0e9af7770e9b9e7cd4cfe2",
+      "ttft_ms": 942.9230028763413,
+      "tpot_ms": 11.60114715332348,
+      "seconds": 3.9012876939959824,
+      "match": true
+    },
+    {
+      "id": "colors-1",
+      "k": 2,
+      "prefix": 2,
+      "output": 256,
+      "sha256": "143ef76a8672cb022dbc11fbabfec07bec306d551a0e9af7770e9b9e7cd4cfe2",
+      "ttft_ms": 1392.8904379718006,
+      "tpot_ms": 16.613441230911835,
+      "seconds": 5.629455666989088,
+      "match": true
+    },
+    {
+      "id": "colors-2",
+      "k": 3,
+      "prefix": 3,
+      "output": 256,
+      "sha256": "3c767a4796e5c5093e697a18ae419f4b7c7e77590996233d7df2ad74ea830644",
+      "ttft_ms": 1839.1858579125255,
+      "tpot_ms": 21.724836674391053,
+      "seconds": 7.379140175879002,
+      "match": true
+    },
+    {
+      "id": "colors-3",
+      "k": 4,
+      "prefix": 4,
+      "output": 256,
+      "sha256": "143ef76a8672cb022dbc11fbabfec07bec306d551a0e9af7770e9b9e7cd4cfe2",
+      "ttft_ms": 2285.0534541066736,
+      "tpot_ms": 26.761541737462668,
+      "seconds": 9.10936659318395,
+      "match": true
+    }
+  ]
+}

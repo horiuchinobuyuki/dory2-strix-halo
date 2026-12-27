@@ -1,0 +1,34 @@
+{
+  "name": "plain-4-qa",
+  "concurrency": 1,
+  "prompt_tokens": 20,
+  "generated": 128,
+  "wall_s": 3.3671642001718283,
+  "throughput": 38.01418415931961,
+  "ttft_ms": [
+    65.844242926687,
+    65.844242926687
+  ],
+  "tpot_ms": [
+    25.98751385835564,
+    25.98751385835564
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "qa",
+      "k": 4,
+      "prefix": 4,
+      "output": 128,
+      "sha256": "d5877f6bed91c46c55486f11cdaf4a8c5d0b4f6b5be78a1b09268260e44f559e",
+      "ttft_ms": 65.844242926687,
+      "tpot_ms": 25.98751385835564,
+      "seconds": 3.3663359000347555,
+      "match": true
+    }
+  ]
+}

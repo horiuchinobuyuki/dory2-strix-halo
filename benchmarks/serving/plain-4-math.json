@@ -1,0 +1,34 @@
+{
+  "name": "plain-4-math",
+  "concurrency": 1,
+  "prompt_tokens": 23,
+  "generated": 128,
+  "wall_s": 3.3870850650127977,
+  "throughput": 37.79060683246122,
+  "ttft_ms": [
+    68.90278006903827,
+    68.90278006903827
+  ],
+  "tpot_ms": [
+    26.11917892918284,
+    26.11917892918284
+  ],
+  "cached": 0,
+  "accepted": 0,
+  "drafted": 0,
+  "nan_guard": 0,
+  "matched": 1,
+  "rows": [
+    {
+      "id": "math",
+      "k": 4,
+      "prefix": 4,
+      "output": 128,
+      "sha256": "5d497d180184ded5314f49630cf7d8d06b6472737bf2a1d37e20fabecceebc2a",
+      "ttft_ms": 68.90278006903827,
+      "tpot_ms": 26.11917892918284,
+      "seconds": 3.3861351700033993,
+      "match": true
+    }
+  ]
+}
